@@ -2,7 +2,7 @@
 
 // ▶ Is the LASD taking applications? true = open, false = closed (the form is hidden).
 //   Keep this in step with lasdOpen in the bot's config.js and the LASD card on the213.org/apply.html (data-open).
-const HIRING = true;
+const HIRING = false;
 
 // ▶ Same Discord invite as the main site.
 const DISCORD_INVITE = "https://discord.gg/the213";
